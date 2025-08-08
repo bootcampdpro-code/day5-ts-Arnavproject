@@ -4,3 +4,6 @@ function greet(user) {
     return "Hello, " + user;
 }
 console.log(greet(name));
+
+
+console.log("bootcamp");
